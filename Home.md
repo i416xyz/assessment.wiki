@@ -1,2 +1,2 @@
 Welcome to the assessment wiki!
-いいところ診断について
+###いいところ診断について
